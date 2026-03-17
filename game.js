@@ -341,5 +341,13 @@ export class GameLogic {
 
     return groups;
   }
+
+    /**
+       * 重置游戏：清空所有状态并重新初始化棋盘（需求 8.4）
+       */
+      resetGame() {
+        this.state = new GameState();
+        this.initBoard();
+      }
 }
 

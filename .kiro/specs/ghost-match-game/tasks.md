@@ -137,8 +137,8 @@
     - 所有方法返回 `Promise<void>`，动画完成后 resolve
     - _需求：7.1, 7.2, 7.3, 7.4, 7.5_
 
-- [~] 9. 实现输入处理与动画锁定
-  - [~] 9.1 实现 `InputHandler.attach()` 和 `InputHandler.detach()`
+- [x] 9. 实现输入处理与动画锁定
+  - [x] 9.1 实现 `InputHandler.attach()` 和 `InputHandler.detach()`
     - 绑定点击和触摸事件到游戏板 DOM 元素
     - 动画播放期间（`isAnimating === true`）忽略所有输入
     - _需求：3.1, 7.6_
@@ -149,19 +149,19 @@
     - `// Feature: ghost-match-game, Property 10: 动画期间禁止输入`
     - 模拟 `isAnimating=true` 状态下的交换请求，断言游戏状态不发生任何变化
 
-- [~] 10. 串联所有模块，完成游戏主流程
-  - [~] 10.1 在 `index.html` 中初始化所有模块并连接主循环
+- [x] 10. 串联所有模块，完成游戏主流程
+  - [x] 10.1 在 `index.html` 中初始化所有模块并连接主循环
     - 页面加载后调用 `GameLogic.initBoard()`，`Renderer.renderBoard()`
     - `InputHandler` 将点击事件路由到 `GameLogic.trySwap()`
     - `trySwap` 完成后依次调用 `AnimationEngine`、`runComboLoop()`、`checkDeadlock()`、`Renderer` 更新界面
     - 步数归零时触发 `Renderer.showGameOver()`，"再玩一次"按钮调用 `GameLogic.resetGame()`
     - _需求：1.1, 8.1, 8.4_
 
-  - [~] 10.2 实现 `GameLogic.resetGame()`
+  - [x] 10.2 实现 `GameLogic.resetGame()`
     - 重置所有 `GameState` 字段，重新调用 `initBoard()`
     - _需求：8.4_
 
-- [~] 11. 最终检查点 —— 确保所有测试通过
+- [x] 11. 最终检查点 —— 确保所有测试通过
   - 运行 `npx vitest --run`，确保所有测试通过，如有问题请向用户说明。
 
 ## 备注
