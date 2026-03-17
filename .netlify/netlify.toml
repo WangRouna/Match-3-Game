@@ -1,0 +1,29 @@
+functionsDirectory = "/Users/yihuliu/dev/workspace/front-end/Match-3-Game/netlify/functions"
+functionsDirectoryOrigin = "config-v1"
+plugins = []
+headers = []
+redirects = []
+
+[functions]
+
+[functions."*"]
+
+[build]
+publish = "/Users/yihuliu/dev/workspace/front-end/Match-3-Game"
+publishOrigin = "config"
+commandOrigin = "ui"
+functions = "/Users/yihuliu/dev/workspace/front-end/Match-3-Game/netlify/functions"
+
+[build.environment]
+
+[build.processing]
+
+[build.processing.css]
+
+[build.processing.html]
+
+[build.processing.images]
+
+[build.processing.js]
+
+[build.services]

@@ -1,0 +1,14 @@
+{
+  "name": "ghost-match-game",
+  "version": "1.0.0",
+  "description": "小鬼消消乐 - HTML5 休闲消除游戏",
+  "type": "module",
+  "scripts": {
+    "test": "vitest --run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "vitest": "^2.0.0",
+    "fast-check": "^3.0.0"
+  }
+}
